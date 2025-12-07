@@ -1,0 +1,11 @@
+{
+  "window": {
+    "width": 800,
+    "height": 600,
+    "caption": "Tetris - The Classic Game"
+  },
+  "font": {
+    "name": "Arial",
+    "size": 36
+  }
+}
